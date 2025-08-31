@@ -1,0 +1,7 @@
+com\pablorelojero\wordbuilder\commands\RespuestaCommand.class
+com\pablorelojero\wordbuilder\managers\WordBuilderManager$1.class
+com\pablorelojero\wordbuilder\managers\WordBuilderManager$BuildMode.class
+com\pablorelojero\wordbuilder\managers\WordBuilderManager.class
+com\pablorelojero\wordbuilder\commands\TexturePackCommand.class
+com\pablorelojero\wordbuilder\commands\ModoCommand.class
+com\pablorelojero\wordbuilder\WordBuilder.class

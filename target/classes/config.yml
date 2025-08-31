@@ -1,0 +1,38 @@
+block_mappings:
+  A: "BLACK_WOOL"
+  B: "BLUE_WOOL"
+  C: "ORANGE_CONCRETE"
+  D: "PINK_CONCRETE"
+  E: "PURPLE_CONCRETE"
+  F: "MAGENTA_CONCRETE"
+  G: "CYAN_WOOL"
+  H: "LIME_CONCRETE"
+  I: "LIGHT_GRAY_CONCRETE"
+  J: "LIGHT_BLUE_CONCRETE"
+  K: "GREEN_CONCRETE"
+  L: "GRAY_CONCRETE"
+  M: "LIME_WOOL"
+  N: "CYAN_CONCRETE"
+  O: "LIGHT_BLUE_WOOL"
+  P: "BROWN_CONCRETE"
+  Q: "RED_CONCRETE"
+  R: "LIGHT_GRAY_WOOL"
+  S: "GREEN_WOOL"
+  T: "BLUE_CONCRETE"
+  U: "PINK_WOOL"
+  V: "GRAY_WOOL"
+  W: "BLACK_CONCRETE"
+  X: "BROWN_WOOL"
+  Y: "ORANGE_WOOL"
+  Z: "MAGENTA_WOOL"
+
+texture_pack:
+  enabled: true
+  url: "https://download.mc-packs.net/pack/8024761e9ca2a536465ef2e9a0d1523ab3a04897.zip"
+  sha1: "8024761e9ca2a536465ef2e9a0d1523ab3a04897"
+  auto_apply: true
+
+
+default_mode: "vertical"
+block_spacing: 0
+construction_delay: 0

@@ -1,0 +1,31 @@
+name: WordBuilder
+version: 1.0.2
+main: com.pablorelojero.wordbuilder.WordBuilder
+api-version: 1.20
+author: PabloRelojero
+description: Plugin para escribir palabras con bloques individuales
+
+commands:
+  respuesta:
+    description: Escribe una palabra con bloques
+    usage: /respuesta <palabra>
+    permission: wordbuilder.respuesta
+  modo:
+    description: Cambia el modo de construcción (vertical/horizontal)
+    usage: /modo <vertical|horizontal>
+    permission: wordbuilder.modo
+  texturepack:
+    description: Obtiene el link del texture pack necesario
+    usage: /texturepack
+    permission: wordbuilder.texturepack
+
+permissions:
+  wordbuilder.respuesta:
+    description: Permite usar el comando respuesta
+    default: true
+  wordbuilder.modo:
+    description: Permite cambiar el modo de construcción
+    default: true
+  wordbuilder.texturepack:
+    description: Permite obtener el link del texture pack
+    default: true
